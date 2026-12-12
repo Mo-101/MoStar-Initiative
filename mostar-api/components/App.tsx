@@ -46,7 +46,7 @@ export default function App() {
 
       <div className="container">
         <div className="header">
-          <h1>🚀 MoStar Industries</h1>
+          <h1>🚀 MoStar Intelligent Systems</h1>
           <p>Advanced AI Platform • Futuristic Intelligence • Limitless Possibilities</p>
         </div>
 

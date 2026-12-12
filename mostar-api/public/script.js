@@ -253,7 +253,7 @@ function register() {
         document.getElementById('authSection').innerHTML = `
             <div class="alert alert-success">
                 <h3 style="margin-bottom: 10px;">🎉 Registration Successful!</h3>
-                <p>Welcome to MoStar Industries, Agent ${username}!</p>
+                <p>Welcome to MoStar Intelligent Systems, Agent ${username}!</p>
                 <p style="margin: 15px 0;">Your API key is:</p>
                 <div style="background: rgba(0,0,0,0.2); padding: 15px; border-radius: 10px; font-family: monospace; word-break: break-all;">${mockApiKey}</div>
                 <button class="btn" onclick="login('${mockApiKey}')" style="width: 100%; margin-top: 20px;">
